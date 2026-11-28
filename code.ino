@@ -1,14 +1,14 @@
 // ===== ISI DARI BLYNK (Firmware Configuration) =====
 #define BLYNK_TEMPLATE_ID   "TMPL6wtYaAmHu"
 #define BLYNK_TEMPLATE_NAME "SISTEM PENDETEKSI KEBAKARAN DAN PEMADAM OTOMATIS"
-#define BLYNK_AUTH_TOKEN    "2iTqZVvUxT4xGzeO08UPHD-8232Sir-r"
+#define BLYNK_AUTH_TOKEN    "ISI TOKEN YANG SUDAH DIBERIKAN SESUAI PADA BLYNK"
 
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
 
 // ===== WI-FI (harus 2,4 GHz) =====
 char ssid[] = "Redmi Note 12";
-char pass[] = "44444444";
+char pass[] = "4444444";
 
 // ===== Pemetaan pin =====
 const int SENSOR_TENGAH = 32;  // LED kuning 
